@@ -835,25 +835,25 @@ A: Umm. I think I'll just stick to my old job and save myself all **the hassle**
 
 ### [187] Daily Life - Going On A Diet
 
-A: Oh man! I've been starving myself for days now and I haven't lost an ounce!
+A: Oh man! I've been **starving myself** for days now and I haven't lost an **ounce**!
 
 B: Are you trying to lose weight?
 
-A: Yeah, my friend is getting married next month and I'm supposed to be a bridesmaid. I have to fit into my dress and look nice for her wedding, but I haven't lost any weight! Look at these love handles.
+A: Yeah, my friend is getting married next month and I'm supposed to be a **bridesmaid**. I have to fit into my dress and look nice for her wedding, but I haven't lost any weight! Look at these **love handles**.
 
 B: You don't have to starve yourself to lose weight. I think that's where you're going wrong.
 
 A: Why? If I eat less, then my body will start eating away at my fat reserves right?
 
-B: Not really. You should try to not eat foods high in calories, salts or saturated fats. Stay away from oily food and artificial flavors.
+B: Not really. You should try to not eat foods high in **calories**, salts or **saturated fats**. Stay away from **oily food** and **artificial flavors**.
 
-A: So you are saying that I should eat, but I should just watch what I eat?
+A: So you are saying that I should eat, but I should just **watch what I eat**?
 
-B: Yes! You can also try to reduce your intake of carbohydrates and foods that are high in cholesterol. You can have steamed veggies or increase your protein intake found in chicken or fish.
+B: Yes! You can also try to reduce your intake of carbohydrates and foods that are high in **cholesterol**. You can have steamed veggies or increase your protein intake found in chicken or fish.
 
 A: If I do all this do you think I can lose twenty pounds in four weeks?
 
-B: Don't count on it.
+B: **Don't count on it**.
 
 
 ### [188] The Office - Asking For A Raise
@@ -862,21 +862,21 @@ A: Excuse me sir, may I talk to you?
 
 B: Bill! Sure, come on in. What can I do for you?
 
-A: Well sir, as you know, I have been an employee of this prestigious firm for over ten years.
+A: Well sir, as you know, I have been an employee of this **prestigious** firm for over ten years.
 
 B: Yes.
 
-A: I won't beat around the bush. Sir, I would like a raise. I currently have three companies after me and so I decided to talk to you first.
+A: **I won't beat around the bush**. Sir, I would like a raise. I currently have three companies after me and so I decided to talk to you first.
 
 B: A raise? Son, I would love to give you a raise, but this is just not the right time.
 
-A: I understand your position, and I know that the current economic downturn has had a negative impact on sales, but you must also take into consideration my hard work, pro-activeness and loyalty to this company for over a decade.
+A: I understand your position, and I know that the current **economic downturn** has had a negative **impact** on sales, but you must also **take into consideration** my hard work, pro-activeness and loyalty to this company for over a decade.
 
-B: Taking into account these factors, and considering I don't want to start a brain drain, I'm willing to offer you a ten percent raise and an extra five days of vacation time. How does that sound?
+B: Taking into account these factors, and considering I don't want to start a **brain drain**, I'm willing to offer you a ten percent raise and an extra five days of vacation time. How does that sound?
 
 A: Great! It's a deal! Thank you, sir!
 
-B: Before you go, just out of curiosity, what companies were after you?
+B: Before you go, **just out of curiosity**, what companies were after you?
 
 A: Oh, the electric company, gas company and water company!
 
